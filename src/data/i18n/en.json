@@ -25,7 +25,7 @@
     "education": [
       { "school": "Korea National University of Education", "major": "Computer Education", "degree": "B.S." }
     ],
-    "certifications": ["Secondary School Teacher License (Grade 2)", "JLPT N1"]
+    "certifications": ["Engineer Information Processing (Korea national certification)", "Secondary School Teacher License (Grade 2)", "JLPT N1"]
   },
   "companies": {
     "company-soombit": {
@@ -193,11 +193,11 @@
       "name": "LLM-Based Automatic Quotation System for Audio/Broadcast Equipment",
       "projectType": "AI Automation / Backend",
       "period": "2026",
-      "description": "A 2-stage pipeline in which an LLM converts natural-language requirements into catalog items, wrapped in deterministic validation and correction instead of trusting LLM output as-is. AI drafts; a validation layer that encodes domain rules finalizes.",
+      "description": "The first attempt, using the LLM alone, did not work well, so I learned the estimating procedure from a practitioner and rebuilt the structure around it. A 2-stage pipeline in which an LLM converts natural-language requirements into catalog items, wrapped in deterministic validation and correction instead of trusting LLM output as-is. AI drafts; a validation layer that encodes domain rules finalizes.",
       "achievements": [
         "Stage 1 (LLM): selects only core items — exposes a reduced, section-specific catalog to cut hallucination and token cost; Function Calling enforces structured schema output",
         "Stage 2 (code): amplifiers, brackets, mixers, cables, power, and racks are assembled deterministically from encoded audio design formulas",
-        "18-step validation/correction: duplicate merging, amp output/channels, bracket compatibility, budget overrun and other rule violations are checked and corrected automatically",
+        "Validation/correction: duplicate merging, amp output/channels, bracket compatibility, budget overrun and other rule violations are checked and corrected automatically",
         "Automatic retry loop: code fixes first; only unresolved items are re-requested from AI (up to 3 times)",
         "Async jobs with real-time SSE progress streaming, single-binary deployment with go:embed"
       ]
@@ -246,8 +246,7 @@
       "achievements": [
         "Migrated 1-year codebase to TypeScript solo in 1 week",
         "Extracted specs from existing code, documented behavior with tests before conversion",
-        "AI conversion pipeline + deterministic hooks to block hallucinations",
-        "Surfaced latent bugs in the original code through the testing process"
+        "AI conversion pipeline + deterministic hooks to block hallucinations"
       ]
     },
     "project-bebecook-migration": {
