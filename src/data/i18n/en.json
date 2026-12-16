@@ -43,7 +43,7 @@
         "Linux on-premise system (NVIDIA, CUDA) setup and air-gapped deployment; NixOS-based auto-update system",
         "Licensing and asset protection, TPM, LUKS",
         "Regulatory compliance through automatic SOUP/SBOM generation in CI/CD",
-        "Built E2E test automation for the PACS — about 850 AI-written Playwright scenarios, all run in CI/CD and nightly, with a results dashboard",
+        "Built E2E test automation for the PACS — about 1,200 AI-written Playwright scenarios, all run in CI/CD and nightly, with a results dashboard",
         "Built an in-house development server on Proxmox — a Go web app that instantly provisions a personal development VM for each team member on request"
       ]
     },
